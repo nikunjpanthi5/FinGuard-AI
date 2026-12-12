@@ -1,0 +1,22 @@
+# Core data processing
+numpy>=2.0
+pandas>=2.2
+
+# Classical machine learning
+scikit-learn>=1.5
+xgboost>=2.1
+
+# Graph analytics and explainability
+networkx>=3.3
+shap>=0.46
+
+# Backend API
+fastapi>=0.115
+uvicorn[standard]>=0.30
+
+# Database access
+sqlalchemy>=2.0
+psycopg[binary]>=3.2
+
+# Data visualization
+plotly>=5.24
